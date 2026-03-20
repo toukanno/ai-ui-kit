@@ -17,6 +17,20 @@ AI連携画面で利用する共通UIパーツ集です。
 npm install ai-ui-kit
 ```
 
+## 開発セットアップ
+
+```bash
+npm install
+```
+
+## 検証コマンド
+
+```bash
+npm run build
+npm run typecheck
+npm run lint
+```
+
 ## コンポーネント一覧
 
 | コンポーネント | 説明 |
