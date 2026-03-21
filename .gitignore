@@ -5,3 +5,8 @@ dist/
 *.key
 token.txt
 .DS_Store
+
+# Common rules (auto-added)
+Thumbs.db
+build/
+.idea/
